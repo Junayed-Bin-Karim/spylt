@@ -19,5 +19,5 @@ This project was inspired by an **Awwwards-winning** website and built as part o
 
 > If your product deserves more than just a plain website — let it move, glow, and impress.  
 > Need something like this for your brand?  
-📧 Email me: **Safinr.gg@gmail.com**
+📧 Email me: **junayedbinkarim@gmail.com**
 # spylt
